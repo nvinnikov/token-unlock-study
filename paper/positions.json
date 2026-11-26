@@ -1,0 +1,24 @@
+[
+ {
+  "key": "BIGTIME:1796256000",
+  "coin": "BIGTIME",
+  "unlock_t": 1796256000,
+  "unlock": "2026-12-03 00:00",
+  "fraction": 0.1754,
+  "insiders": 0.0,
+  "first_seen": 1795595302.2101939,
+  "rules": "v1",
+  "status": "open",
+  "entry_ms": 1795663781838,
+  "entry": "2026-11-26 03:29",
+  "entry_delay_min": 210,
+  "entry_px": 0.005824499957602861,
+  "qty": 171688.55820741758,
+  "entry_slippage_bps": 8.6,
+  "btc_entry_px": 60732.0,
+  "btc_qty": 0.016465784100638873,
+  "full_depth": true,
+  "funding_prev_24h": -0.091776,
+  "tradable_skipped": "funding"
+ }
+]

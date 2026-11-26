@@ -1,0 +1,51 @@
+{
+ "events": {
+  "BIGTIME:1796256000": {
+   "coin": "BIGTIME",
+   "dropped_at": null,
+   "first_fraction": 0.1754,
+   "first_seen": 1795595302.2101939,
+   "fraction": 0.1754,
+   "insiders": 0.0,
+   "slug": "big-time",
+   "t": 1796256000,
+   "unlock": "2026-12-03 00:00"
+  },
+  "GRAM:1803254400": {
+   "coin": "GRAM",
+   "dropped_at": null,
+   "first_fraction": 0.3474,
+   "first_seen": 1795595302.2101939,
+   "fraction": 0.3474,
+   "insiders": 0.0,
+   "slug": "ton",
+   "t": 1803254400,
+   "unlock": "2027-02-22 00:00"
+  },
+  "MON:1795564800": {
+   "coin": "MON",
+   "dropped_at": null,
+   "first_fraction": 1.2803,
+   "first_seen": 1795595302.2101939,
+   "fraction": 1.2803,
+   "insiders": 1.0,
+   "slug": "monad",
+   "t": 1795564800,
+   "unlock": "2026-11-25 00:00"
+  },
+  "ONDO:1800230400": {
+   "coin": "ONDO",
+   "dropped_at": null,
+   "first_fraction": 0.4511,
+   "first_seen": 1795595302.2101939,
+   "fraction": 0.4511,
+   "insiders": 1.0,
+   "slug": "ondo-finance",
+   "t": 1800230400,
+   "unlock": "2027-01-18 00:00"
+  }
+ },
+ "perps": 179,
+ "refreshed": 1795624350.503614,
+ "schedules": 93
+}
