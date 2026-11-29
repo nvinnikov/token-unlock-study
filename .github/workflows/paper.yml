@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "7 */3 * * *"
   workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Force a calendar refresh (RULES.md: daily). Off for routine dispatches."
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -18,7 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest
-      - run: python -m unlocks.paper ${{ github.event_name == 'workflow_dispatch' && '--refresh' || '' }}
+      # inputs.refresh is a real boolean (github.event.inputs.refresh would be the string "false", which is truthy)
+      - run: python -m unlocks.paper ${{ inputs.refresh && '--refresh' || '' }}
       - name: Commit state
         if: always()
         run: |
