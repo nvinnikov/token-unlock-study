@@ -1,12 +1,12 @@
 # Paper trading report
 
-Updated 2026-11-29 17:39 UTC. Rules v1. Closed events: 0 of 20 needed.
+Updated 2026-11-30 14:02 UTC. Rules v1. Closed events: 0 of 20 needed.
 
 ## Open
 
 | Token | Unlock | Size | Entry (UTC) | Entry price | Funding prev 24h | Primary now | Tradable |
 |---|---|---|---|---|---|---|---|
-| BIGTIME | 2026-12-03 00:00 | 18% | 2026-11-26 03:29 | 0.0058245 | -9.2% | +6.2% | skipped |
+| BIGTIME | 2026-12-03 00:00 | 18% | 2026-11-26 03:29 | 0.0058245 | -9.2% | +15.6% | skipped |
 
 ## Closed
 
