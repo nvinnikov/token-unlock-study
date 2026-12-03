@@ -8,7 +8,7 @@
   "insiders": 0.0,
   "first_seen": 1795595302.2101939,
   "rules": "v1",
-  "status": "open",
+  "status": "closed",
   "entry_ms": 1795663781838,
   "entry": "2026-11-26 03:29",
   "entry_delay_min": 210,
@@ -19,6 +19,33 @@
   "btc_qty": 0.016465784100638873,
   "full_depth": true,
   "funding_prev_24h": -0.091776,
-  "tradable_skipped": "funding"
+  "tradable_skipped": "funding",
+  "exit_ms": 1796256432215,
+  "exit": "2026-12-03 00:07",
+  "exit_px": 0.004128,
+  "btc_exit_px": 59086.0,
+  "exit_delay_min": 7,
+  "books": {
+   "primary": {
+    "token": 291.269632,
+    "funding_token": -74.913623,
+    "btc": -27.102681,
+    "funding_btc": -0.990269,
+    "fees": -1.656732,
+    "net": 186.606327,
+    "net_pct": 0.186606
+   },
+   "naked": {
+    "token": 291.269632,
+    "funding_token": -74.913623,
+    "btc": 0.0,
+    "funding_btc": 0.0,
+    "fees": -0.768929,
+    "net": 215.58708,
+    "net_pct": 0.215587
+   },
+   "tradable": null
+  },
+  "control": -0.020315
  }
 ]
