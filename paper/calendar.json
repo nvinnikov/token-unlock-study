@@ -11,6 +11,17 @@
    "t": 1796256000,
    "unlock": "2026-12-03 00:00"
   },
+  "CHIP:1807833600": {
+   "coin": "CHIP",
+   "dropped_at": null,
+   "first_fraction": 0.901,
+   "first_seen": 1797527128.7498536,
+   "fraction": 0.901,
+   "insiders": 0.9307,
+   "slug": "usd-ai",
+   "t": 1807833600,
+   "unlock": "2027-04-16 00:00"
+  },
   "GRAM:1803254400": {
    "coin": "GRAM",
    "dropped_at": null,
@@ -45,7 +56,7 @@
    "unlock": "2027-01-18 00:00"
   }
  },
- "perps": 179,
- "refreshed": 1797455010.204632,
+ "perps": 178,
+ "refreshed": 1797527128.7498536,
  "schedules": 93
 }
