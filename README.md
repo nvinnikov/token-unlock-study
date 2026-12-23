@@ -1,7 +1,16 @@
 # Token unlocks: an event study with frozen rules
 
+| | |
+|---|---|
+| **Purpose** | Money first: decide, with rules frozen in advance, whether this trade deserves capital. The repository is also a public, timestamped record of the method. |
+| **Question** | Does a BTC-hedged short in the week before a cliff unlock of 10% or more pay after funding and costs? |
+| **Status** | Paper trading since 2026-11-25, rules v1, no real money. The live count of closed events is in [paper/REPORT.md](paper/REPORT.md). |
+| **Verdict** | Not decided. In-sample backtest +6.3% per trade; 2026 alone is not distinguishable from zero. |
+| **Decision** | After 20 closed paper events, by the three conditions in [RULES.md](RULES.md). At the 2026 event rate (15 events in January to October, 4 of them after June) that takes 13 to 20 months: late 2027 to mid 2028. Twenty events can confirm about +5% per trade, not an effect the size of 2026 (+2.6%). |
+| **Runs** | Paper trader on GitHub Actions, scheduled every 3 hours; in November 2026 GitHub started it every 7 to 12 hours. |
+| **Conclusions** | [CLAIMS.md](CLAIMS.md) |
+
 Does shorting a token before a large scheduled unlock pay, after funding and costs? Everything here is reproducible from public data and the standard library.
-**Status: paper trading, 0 of 20 closed events. No real money.**
 
 This public repository starts from the research repo as it stood on 2026-11-26; the rules in [RULES.md](RULES.md) were frozen on 2026-11-25, before the first paper trade. From here on every paper-trading step is committed by GitHub Actions, so its timestamp is public.
 

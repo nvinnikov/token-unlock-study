@@ -1,5 +1,7 @@
 # Shorting tokens before large unlocks: research note
 
+> **Under review (2026-11-29).** "Funding is not the problem" rests on a worst week of -3.9%. The first paper trade, BIGTIME, had shorts paying 9.2% in the 24 hours before entry. One event, so the backtest finding stands until closed paper events settle it. See [CLAIMS.md](../CLAIMS.md) C6.
+
 As of 2026-11-25. All tables: [backtest/RESULTS.md](../backtest/RESULTS.md). Every trade: [backtest/trades.csv](../backtest/trades.csv).
 Trade size: [backtest/SIZING.md](../backtest/SIZING.md).
 Paper trading rules: [RULES.md](../RULES.md), live log: [paper/REPORT.md](../paper/REPORT.md).
