@@ -33,6 +33,17 @@
    "t": 1803254400,
    "unlock": "2027-02-22 00:00"
   },
+  "INIT:1808611200": {
+   "coin": "INIT",
+   "dropped_at": null,
+   "first_fraction": 0.4405,
+   "first_seen": 1798261750.0512097,
+   "fraction": 0.4405,
+   "insiders": 0.967,
+   "slug": "initia",
+   "t": 1808611200,
+   "unlock": "2027-04-25 00:00"
+  },
   "MON:1795564800": {
    "coin": "MON",
    "dropped_at": null,
@@ -57,6 +68,6 @@
   }
  },
  "perps": 177,
- "refreshed": 1798189434.3268802,
+ "refreshed": 1798261750.0512097,
  "schedules": 93
 }

@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-25 09:03 UTC. Rules v1. Closed events: 1 of 20 needed.
+Updated 2026-12-26 05:09 UTC. Rules v1. Closed events: 1 of 20 needed.
 
 | Book | Trades | Mean | Median | Wins | Worst |
 |---|---|---|---|---|---|
@@ -30,3 +30,4 @@ Updated 2026-12-25 09:03 UTC. Rules v1. Closed events: 1 of 20 needed.
 | ONDO | 2027-01-18 00:00 | 2027-01-11 00:00 | 45% | 100% | 2026-11-25 08:28 |
 | GRAM | 2027-02-22 00:00 | 2027-02-15 00:00 | 35% | 0% | 2026-11-25 08:28 |
 | CHIP | 2027-04-16 00:00 | 2027-04-09 00:00 | 90% | 93% | 2026-12-17 17:05 |
+| INIT | 2027-04-25 00:00 | 2027-04-18 00:00 | 44% | 97% | 2026-12-26 05:09 |
