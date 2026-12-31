@@ -44,6 +44,17 @@
    "t": 1808611200,
    "unlock": "2027-04-25 00:00"
   },
+  "MEGA:1809043200": {
+   "coin": "MEGA",
+   "dropped_at": null,
+   "first_fraction": 0.1316,
+   "first_seen": 1798704338.1083677,
+   "fraction": 0.1316,
+   "insiders": 0.0068,
+   "slug": "megaeth-bridge",
+   "t": 1809043200,
+   "unlock": "2027-04-30 00:00"
+  },
   "MON:1795564800": {
    "coin": "MON",
    "dropped_at": null,
@@ -68,6 +79,6 @@
   }
  },
  "perps": 177,
- "refreshed": 1798632198.32126,
+ "refreshed": 1798704338.1083677,
  "schedules": 93
 }
